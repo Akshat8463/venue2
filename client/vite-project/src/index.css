@@ -1,0 +1,352 @@
+@import url('https://fonts.googleapis.com/css2?family=Alkatra:wght@400..700&family=Mea+Culpa&family=Pacifico&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.font1{
+     font-family: "Alkatra", system-ui;
+  font-optical-sizing: auto;
+
+}
+/* From Uiverse.io by alexmaracinaru */ 
+.card {
+  width: 190px;
+  background: white;
+  padding: .4em;
+  border-radius: 6px;
+}
+
+.card-image {
+  background-color: rgb(236, 236, 236);
+  width: 100%;
+  height: 130px;
+  border-radius: 6px 6px 0 0;
+}
+
+.card-image:hover {
+  transform: scale(0.98);
+}
+
+.category {
+  text-transform: uppercase;
+  font-size: 0.7em;
+  font-weight: 600;
+  color: rgb(63, 121, 230);
+  padding: 10px 7px 0;
+}
+
+.category:hover {
+  cursor: pointer;
+}
+
+.heading {
+  font-weight: 600;
+  color: rgb(88, 87, 87);
+  padding: 7px;
+}
+
+.heading:hover {
+  cursor: pointer;
+}
+
+.author {
+  color: gray;
+  font-weight: 400;
+  font-size: 11px;
+  padding-top: 20px;
+}
+
+.name {
+  font-weight: 600;
+}
+
+.name:hover {
+  cursor: pointer;
+}
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 1s ease forwards;
+}
+
+.delay-100 {
+  animation-delay: 0.1s;
+}
+
+.delay-300 {
+  animation-delay: 0.3s;
+}
+
+.delay-500 {
+  animation-delay: 0.5s;
+}
+
+.delay-700 {
+  animation-delay: 0.7s;
+}
+
+.available-date {
+  background: #22c55e !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.booked-date {
+  background: #ef4444 !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.react-calendar {
+  width: 100%;
+  border: none !important;
+}
+
+.react-calendar__tile {
+  padding: 12px 0;
+}
+.available-date {
+  background: #22c55e !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.booked-date {
+  background: #ef4444 !important;
+  color: white !important;
+  border-radius: 50%;
+}
+
+.react-calendar {
+  width: 100%;
+  border: none;
+  border-radius: 15px;
+  padding: 10px;
+}
+
+
+
+
+
+
+/* =========================================
+   BOOKING CALENDAR
+========================================= */
+
+/* =========================================
+   PREMIUM MINIMAL BOOKING CALENDAR
+========================================= */
+
+.react-calendar {
+  width: 100%;
+  border: none !important;
+  background: transparent;
+  font-family: inherit;
+}
+
+
+/* Calendar Navigation */
+
+.react-calendar__navigation {
+  display: flex;
+  align-items: center;
+  margin-bottom: 12px;
+  height: 45px;
+}
+
+.react-calendar__navigation button {
+  min-width: 40px;
+  background: transparent;
+  border: none;
+  border-radius: 8px;
+  font-size: 18px;
+  font-weight: 600;
+  color: #374151;
+  transition: all 0.2s ease;
+}
+
+.react-calendar__navigation button:hover {
+  background: #f3f4f6;
+}
+
+.react-calendar__navigation button:disabled {
+  background: transparent;
+}
+
+
+/* Month / Year */
+
+.react-calendar__navigation__label {
+  font-size: 17px !important;
+  font-weight: 700 !important;
+  color: #1f2937 !important;
+}
+
+
+/* Weekdays */
+
+.react-calendar__month-view__weekdays {
+  margin-bottom: 8px;
+}
+
+.react-calendar__month-view__weekdays__weekday {
+  text-decoration: none !important;
+  font-size: 12px;
+  font-weight: 600;
+  color: #9ca3af;
+  text-transform: uppercase;
+}
+
+
+/* All Date Buttons */
+
+.react-calendar__tile {
+  height: 42px;
+  border: none;
+  background: transparent;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 500;
+  color: #374151;
+  transition: all 0.2s ease;
+}
+
+
+/* Normal Hover */
+
+.react-calendar__tile:hover {
+  background: #f3f4f6;
+}
+
+
+/* Previous / Next Month Dates */
+
+.react-calendar__month-view__days__day--neighboringMonth {
+  color: #d1d5db !important;
+}
+
+
+/* =========================================
+   AVAILABLE DATE
+========================================= */
+
+.available-date {
+  background: #dcfce7 !important;
+  color: #15803d !important;
+  font-weight: 600 !important;
+}
+
+.available-date:hover {
+  background: #bbf7d0 !important;
+  transform: scale(1.03);
+}
+
+
+/* =========================================
+   BOOKED DATE
+========================================= */
+
+.booked-date {
+  background: #fee2e2 !important;
+  color: #dc2626 !important;
+  font-weight: 600 !important;
+  cursor: not-allowed !important;
+}
+
+.booked-date:hover {
+  background: #fecaca !important;
+}
+
+
+/* =========================================
+   SELECTED DATE
+========================================= */
+
+.react-calendar__tile--active {
+  background: #c2a58b !important;
+  color: white !important;
+  font-weight: 700 !important;
+}
+
+
+/* Selected + Hover */
+
+.react-calendar__tile--active:hover {
+  background: #b39276 !important;
+}
+
+
+/* =========================================
+   TODAY
+========================================= */
+
+.react-calendar__tile--now {
+  background: transparent !important;
+  border: 1.5px solid #c2a58b !important;
+  color: #9a7b5f !important;
+  font-weight: 700 !important;
+}
+
+
+/* =========================================
+   PAST / DISABLED DATES
+========================================= */
+
+.react-calendar__tile:disabled {
+  background: transparent !important;
+  color: #d1d5db !important;
+  cursor: not-allowed;
+}
+
+
+/* =========================================
+   DISABLED BOOKED DATES
+========================================= */
+
+.react-calendar__tile.booked-date:disabled {
+  background: #fee2e2 !important;
+  color: #dc2626 !important;
+  opacity: 0.9;
+}
+
+
+/* =========================================
+   CALENDAR CONTAINER
+========================================= */
+
+.react-calendar {
+  padding: 4px;
+}
+
+
+/* Remove ugly focus outline */
+
+.react-calendar button:focus {
+  outline: none;
+}
+
+
+/* Mobile */
+
+@media (max-width: 500px) {
+
+  .react-calendar__tile {
+    height: 38px;
+    font-size: 13px;
+  }
+
+  .react-calendar__navigation__label {
+    font-size: 15px !important;
+  }
+
+}
